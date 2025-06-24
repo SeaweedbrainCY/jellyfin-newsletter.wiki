@@ -3,20 +3,20 @@
 For every custom strings you can modify in the configuration file (`config.yml`), you can insert placeholders that will be replaced in the final email. 
 ### Available placeholders 
 Currently, the following placeholders are available : 
-| Placeholder | Description | Example | Version | 
+| Placeholder | Example |  Description | Version | 
 |---|---|---|---|
-|`{date}` | Date of the day. Format `Y-m-d`. | `2025-06-19` | `>= v0.5.0` |
-|`{day_name}` | Today's day name, localized. | `Monday` | `>= v0.5.0` |
-|`{day_number}` | Today's day number of the month. | `19` | `>= v0.5.0` |
-|`{month_name}` | Current month name, localized. | `June` | `>= v0.5.0` |
-|`{month_number}` | Current month number. | `06` | `>= v0.5.0` |
-|`{year}` | Current year. | `2025` | `>= v0.5.0` |
-|`{start_date}` | First date new addition are taken into account. Depends on `observed_period_days` config parameter.  Format `Y-m-d`. | `2025-05-18` | `>= v0.5.0` |
-|`{start_day_name}` | Day name of the first observed date. | `Sunday` | `>= v0.5.0` |
-|`{start_day_number}` | Day number of the first observed date. | `19` | `>= v0.5.0` |
-|`{start_month_name}` | Month name of the first observed date. | `May` | `>= v0.5.0` |
-|`{start_month_number}` | Month number of the first observed date. | `05` | `>= v0.5.0` |
-|`{start_year}` | Year the first observed date. | `2025` | `>= v0.5.0` |
+|`{date}` | `2025-06-19` | Date of the day. Format `Y-m-d`. |  `>= v0.5.0` |
+|`{day_name}` | `Monday` | Today's day name, localized. |  `>= v0.5.0` |
+|`{day_number}` | `19` | Today's day number of the month. |  `>= v0.5.0` |
+|`{month_name}` | `June` |  Current month name, localized. | `>= v0.5.0` |
+|`{month_number}` | `06` | Current month number. |  `>= v0.5.0` |
+|`{year}` | `2025` | Current year. |  `>= v0.5.0` |
+|`{start_date}` | `2025-05-18` | First date new addition are taken into account. Depends on `observed_period_days` config parameter.  Format `Y-m-d`. |  `>= v0.5.0` |
+|`{start_day_name}` |  `Sunday` | Day name of the first observed date. | `>= v0.5.0` |
+|`{start_day_number}` | `19` | Day number of the first observed date. |  `>= v0.5.0` |
+|`{start_month_name}` | `May` |  Month name of the first observed date. | `>= v0.5.0` |
+|`{start_month_number}` | `05` | Month number of the first observed date. |  `>= v0.5.0` |
+|`{start_year}` | `2025` | Year the first observed date. |  `>= v0.5.0` |
 
 > [!Note]
 > Don't see what you are looking for? [Open an issue](https://github.com/SeaweedbrainCY/jellyfin-newsletter/issues) to request a new custom value!
