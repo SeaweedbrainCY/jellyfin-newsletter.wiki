@@ -4,3 +4,4 @@ Most information is available in the repository's Readme, but this wiki has docu
 
 ## Table of contents
 - [How to use placeholders to dynamically customize your emails](https://github.com/SeaweedbrainCY/jellyfin-newsletter/wiki/How-to-use-placeholder)
+- [Troubleshoot the setup and the newsletter generation](https://github.com/SeaweedbrainCY/jellyfin-newsletter/wiki/Troubleshoot-the-setup-and-newsletter-generation)
