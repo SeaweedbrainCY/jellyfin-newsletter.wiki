@@ -14,7 +14,7 @@ This will enable more verbose logging and display additional information provide
 
 You can enable the dry-run mode by setting 
 ```yaml
-dry_run:
+dry-run:
     enabled: true
 ```
 in your config.yaml file. This will simulate the sending of emails without actually sending them. By default it will save in `/app/previews/` (for docker installation and `./previews/` for local installation) : 
