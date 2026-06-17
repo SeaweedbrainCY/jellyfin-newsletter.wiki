@@ -57,3 +57,8 @@ services:
 ```
 
 And you're good to go !
+
+> [!note]
+> **If your local theme directory doesn't have the theme mentioned in your config file, Jellyfin-Newsletter will try to find in the default embedded themes.**
+>
+> If the theme is still not found, the script will fail to start.
