@@ -1,3 +1,9 @@
+> [!important]
+> Jellyfin-Newsletter docs has been moved to [jellyfin-newsletter.seaweedbrain.xyz](https://jellyfin-newsletter.seaweedbrain.xyz/)
+
+**The following is deprecated**
+
+
 Jellyfin-Newsletter comes with built-in and embedded themes (listed [here](https://github.com/SeaweedbrainCY/jellyfin-newsletter#custom-themes). However, before your new beautiful theme gets included in the official themes, you can just instruct Jellyfin-Newsletter to use a local theme file. 
 
 ## Run Jellyfin-Newsletter with a local theme file
