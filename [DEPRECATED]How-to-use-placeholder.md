@@ -1,3 +1,10 @@
+> [!important]
+> Jellyfin-Newsletter docs has been moved to [jellyfin-newsletter.seaweedbrain.xyz](https://jellyfin-newsletter.seaweedbrain.xyz/)
+
+**The following is deprecated**
+
+
+
 **You may want to use dynamic values in your newsletter. That's what these placeholders are used for!**
 
 For every custom strings you can modify in the configuration file (`config.yml`), you can insert placeholders that will be replaced in the final email. 
