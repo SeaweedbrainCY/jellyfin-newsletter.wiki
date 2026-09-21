@@ -1,3 +1,10 @@
+> [!important]
+> Jellyfin-Newsletter docs has been moved to [jellyfin-newsletter.seaweedbrain.xyz](https://jellyfin-newsletter.seaweedbrain.xyz/)
+
+**The following is deprecated**
+
+
+
 Jellyfin-Newsletter has built-in several troubleshooting tools to help you identify issues with your setup or help you contribute to the project 
 
 
